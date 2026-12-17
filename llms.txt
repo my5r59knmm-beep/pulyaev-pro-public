@@ -1,0 +1,25 @@
+# PULYAEV.PRO
+
+> Independent bilingual (RU / EN, with ZH-Hans architecture ready) personal website and authorial journal of Anton Pulyaev (Антон Пуляев) — Russian-qualified advocate since 2006 (Bar Registry No. 23/2808, Krasnodar Krai Bar Association) and Managing Partner at ADVOLAW (https://advolaw.ru/).
+> Focus: Law. Economics. Technology. People. (Право. Экономика. Технологии. Люди.)
+
+## Author Identity & Legal Distinction
+- **Author:** Anton V. Pulyaev (Пуляев Антон Васильевич)
+- **Qualification:** Russian-qualified advocate since 2006, Bar Registry No. 23/2808 (APKK); practices Russian law exclusively (not admitted in the US, UK, PRC, or other foreign bars)
+- **Practice:** Managing Partner at ADVOLAW (https://advolaw.ru/ · https://advolaw.ru/o-upravlyayushchem-partnere)
+- **Editorial Independence:** PULYAEV.PRO is an independent personal authorial journal; formal legal representation is conducted separately by ADVOLAW under statutory attorney-client privilege.
+- **Email:** team@advolaw.ru
+
+## Core Pages
+- [Language Selector](https://pulyaev.pro/)
+- [Russian Edition](https://pulyaev.pro/)
+- [English Edition](https://pulyaev.pro/en/)
+- [Биография / About (RU)](https://pulyaev.pro/ru/about/)
+- [About / Biography (EN)](https://pulyaev.pro/en/about/)
+
+## Syndication & Machine-Readable Feeds
+- [RSS (Russian)](https://pulyaev.pro/ru/rss.xml)
+- [RSS (English)](https://pulyaev.pro/en/rss.xml)
+- [PULYAEV Audio Podcast RSS (Russian)](https://pulyaev.pro/ru/audio/rss.xml)
+- [PULYAEV Audio Podcast RSS (English)](https://pulyaev.pro/en/audio/rss.xml)
+- [XML Sitemap](https://pulyaev.pro/sitemap.xml)

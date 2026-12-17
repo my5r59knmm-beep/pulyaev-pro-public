@@ -1,0 +1,7 @@
+# Reserve mirror / demonstration preview build.
+# Crawling is intentionally ALLOWED (Allow: /) so search engines can fetch
+# HTML <meta name="robots" content="noindex, nofollow, noarchive"> and
+# HTTP X-Robots-Tag headers and drop mirror URLs from search indexes
+# (Google Search Central & Yandex Webmaster best practice).
+User-agent: *
+Allow: /

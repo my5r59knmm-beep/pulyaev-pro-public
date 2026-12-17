@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>PULYAEV.PRO Audio — Антон Пуляев</title>
+    <link>https://pulyaev.pro/</link>
+    <language>ru</language>
+    <description>Аудиоверсии авторских публикаций и исследований адвоката Антона Пуляева, управляющего партнёра ADVOLAW: право, экономика, технологии и люди.</description>
+    <lastBuildDate>Thu, 17 Dec 2026 18:21:09 GMT</lastBuildDate>
+    <atom:link href="https://pulyaev.pro/ru/audio/rss.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Антон Пуляев</itunes:author>
+    <itunes:summary>Аудиоверсии авторских публикаций и исследований адвоката Антона Пуляева, управляющего партнёра ADVOLAW: право, экономика, технологии и люди.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>Антон Пуляев</itunes:name>
+      <itunes:email>team@advolaw.ru</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://pulyaev.pro/assets/images/podcast-cover-ru.png" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:category text="Technology" />
+    <itunes:category text="Business" />
+  </channel>
+</rss>
