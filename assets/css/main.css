@@ -206,10 +206,10 @@ a:hover {
 }
 
 .brand-wordmark {
-  font-family: var(--font-sans);
-  font-size: 0.9375rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: 0.055em;
   text-transform: uppercase;
   line-height: 1;
   color: var(--accent);
@@ -385,8 +385,8 @@ a:hover {
     gap: 0.5rem;
   }
   .brand-wordmark {
-    font-size: 0.8rem;
-    letter-spacing: 0.08em;
+    font-size: 0.9375rem;
+    letter-spacing: 0.04em;
   }
   .header-controls {
     gap: 0.38rem;
@@ -406,8 +406,8 @@ a:hover {
 
 @media (max-width: 360px) {
   .brand-wordmark {
-    font-size: 0.74rem;
-    letter-spacing: 0.06em;
+    font-size: 0.875rem;
+    letter-spacing: 0.03em;
   }
   .lang-switch {
     font-size: 0.66rem;

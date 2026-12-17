@@ -1,13 +1,20 @@
 # PULYAEV.PRO
 
-> Independent bilingual (RU / EN, with ZH-Hans architecture ready) personal website and authorial journal of Anton Pulyaev (Антон Пуляев) — Russian-qualified advocate since 2006 (Bar Registry No. 23/2808, Krasnodar Krai Bar Association) and Managing Partner at ADVOLAW (https://advolaw.ru/).
-> Focus: Law. Economics. Technology. People. (Право. Экономика. Технологии. Люди.)
+> Independent bilingual (RU / EN) personal website and authorial journal of Anton Pulyaev (Антон Пуляев) — a Russian advocate (advocate admitted in Russia since 2006) and Managing Partner at ADVOLAW (https://advolaw.ru).
+> Slogan: Law. Economics. Technology. People. (Право. Экономика. Технологии. Люди.)
+> Practice: We represent and protect the interests of Russian and foreign clients. (Представляем и защищаем интересы российских и иностранных доверителей.) Russian and cross-border legal practice.
+> A Simplified Chinese edition is prepared and is not published.
 
 ## Author Identity & Legal Distinction
 - **Author:** Anton V. Pulyaev (Пуляев Антон Васильевич)
-- **Qualification:** Russian-qualified advocate since 2006, Bar Registry No. 23/2808 (APKK); practices Russian law exclusively (not admitted in the US, UK, PRC, or other foreign bars)
-- **Practice:** Managing Partner at ADVOLAW (https://advolaw.ru/ · https://advolaw.ru/o-upravlyayushchem-partnere)
-- **Editorial Independence:** PULYAEV.PRO is an independent personal authorial journal; formal legal representation is conducted separately by ADVOLAW under statutory attorney-client privilege.
+- **Stable @id:** https://pulyaev.pro/#person
+- **url:** https://pulyaev.pro
+- **jobTitle:** Russian advocate, Managing Partner at ADVOLAW
+- **Qualification:** Advocate admitted in Russia since 2006. Not admitted to practice as an attorney or solicitor in the United States, the United Kingdom, Mainland China, or any other foreign jurisdiction.
+- **worksFor / affiliation:** ADVOLAW — @id https://advolaw.ru/#organization — url https://advolaw.ru
+- **sameAs:** https://advolaw.ru/o-upravlyayushchem-partnere · https://advolaw.ru
+- **Practice:** Managing Partner at ADVOLAW. The practice represents and protects the interests of Russian and foreign clients in Russian and cross-border matters.
+- **Editorial Independence:** PULYAEV.PRO is an independent personal authorial journal and does not duplicate the corporate website https://advolaw.ru. Formal legal representation is conducted separately by ADVOLAW under statutory attorney-client privilege.
 - **Email:** team@advolaw.ru
 
 ## Core Pages
