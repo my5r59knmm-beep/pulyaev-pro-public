@@ -1,4 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
+    <loc>https://pulyaev.pro/en/about/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulyaev.pro/en/about/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pulyaev.pro/ru/about/" />
+  </url><url>
+    <loc>https://pulyaev.pro/en/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulyaev.pro/en/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pulyaev.pro/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pulyaev.pro/" />
+  </url><url>
+    <loc>https://pulyaev.pro/en/legal/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulyaev.pro/en/legal/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pulyaev.pro/ru/legal/" />
+  </url><url>
+    <loc>https://pulyaev.pro/en/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulyaev.pro/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pulyaev.pro/ru/privacy/" />
+  </url><url>
+    <loc>https://pulyaev.pro/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pulyaev.pro/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulyaev.pro/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pulyaev.pro/" />
+  </url><url>
+    <loc>https://pulyaev.pro/ru/about/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pulyaev.pro/ru/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulyaev.pro/en/about/" />
+  </url><url>
+    <loc>https://pulyaev.pro/ru/legal/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pulyaev.pro/ru/legal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulyaev.pro/en/legal/" />
+  </url><url>
+    <loc>https://pulyaev.pro/ru/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://pulyaev.pro/ru/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulyaev.pro/en/privacy/" />
+  </url>
 </urlset>
