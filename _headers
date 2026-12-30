@@ -1,6 +1,3 @@
-# HTTP Security Headers for static hosting (Netlify / compatible static hosts)
-# Note: Light-only zero-inline-JS architecture permits strict `script-src 'self'` with zero inline script hashes.
-
 /*
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self' https:; connect-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload

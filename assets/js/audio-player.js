@@ -1,17 +1,10 @@
 /**
- * PULYAEV Audio — Lightweight deferred editorial audio player (~4 KB).
- * Features:
- * - Zero audio preloading (preload="none" until explicit user playback)
- * - Play/pause, -15s/+30s skip, range seek, 0.75x–2x speed selector
- * - Per-article position persistence and playback rate persistence in localStorage
- * - Background playback & OS lock-screen / hardware media keys via Media Session API
- * - Full graceful degradation to native <audio controls preload="none"> without JS
+ * PULYAEV Audio — deferred player.
+ * Play/pause, skip, seek, speed.
+ * Falls back to native <audio controls> without JavaScript.
  */
 (function () {
   'use strict';
-
-  var RATE_KEY = 'pulyaev-audio-rate';
-  var POS_PREFIX = 'pulyaev-audio-pos:';
 
   function formatTime(sec) {
     if (!isFinite(sec) || sec < 0) sec = 0;
@@ -22,18 +15,6 @@
     var mm = m < 10 ? '0' + m : String(m);
     var ss = s < 10 ? '0' + s : String(s);
     return h > 0 ? h + ':' + mm + ':' + ss : mm + ':' + ss;
-  }
-
-  function storageGet(key) {
-    try { return window.localStorage.getItem(key); } catch (_) { return null; }
-  }
-
-  function storageSet(key, val) {
-    try { window.localStorage.setItem(key, val); } catch (_) {}
-  }
-
-  function storageRemove(key) {
-    try { window.localStorage.removeItem(key); } catch (_) {}
   }
 
   function initPlayer(root) {
@@ -53,16 +34,12 @@
     var speedSelect = root.querySelector('[data-ap-speed]');
     var statusEl = root.querySelector('[data-ap-status]');
 
-    var key = root.getAttribute('data-audio-key') || window.location.pathname;
-    var posKey = POS_PREFIX + key;
     var knownDuration = Number(root.getAttribute('data-audio-duration')) || 0;
     var labelPlay = root.getAttribute('data-label-play') || 'Play';
     var labelPause = root.getAttribute('data-label-pause') || 'Pause';
     var statusLoading = root.getAttribute('data-status-loading') || 'Loading…';
     var statusError = root.getAttribute('data-status-error') || 'Error';
-    var labelResumed = root.getAttribute('data-label-resumed') || 'Resume at';
 
-    // Upgrade native element to custom UI without downloading audio
     audio.removeAttribute('controls');
     audio.setAttribute('hidden', '');
     controls.removeAttribute('hidden');
@@ -70,7 +47,6 @@
 
     var pendingSeek = null;
     var isScrubbing = false;
-    var lastSavedAt = 0;
 
     function getDuration() {
       return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : knownDuration;
@@ -145,25 +121,11 @@
       } catch (_) {}
     }
 
-    function savePosition(force) {
-      var now = Date.now();
-      if (!force && now - lastSavedAt < 2000) return;
-      lastSavedAt = now;
-      var dur = getDuration();
-      var cur = audio.currentTime || 0;
-      if (dur > 0 && cur >= dur - 3) {
-        storageRemove(posKey);
-      } else if (cur >= 3) {
-        storageSet(posKey, String(Math.floor(cur)));
-      }
-    }
-
     function applyRate(val) {
       var num = Number(val);
       if (!isFinite(num) || num < 0.75 || num > 2) num = 1;
       audio.playbackRate = num;
       speedSelect.value = String(num);
-      storageSet(RATE_KEY, String(num));
       updateMediaSessionPosition();
     }
 
@@ -177,7 +139,6 @@
         pendingSeek = clamped;
       }
       updateProgressUI(clamped);
-      savePosition(true);
       updateMediaSessionPosition();
     }
 
@@ -200,24 +161,9 @@
       }
     }
 
-    // Restore saved rate & position WITHOUT fetching audio bytes
-    var savedRate = storageGet(RATE_KEY);
-    if (savedRate && ['0.75', '1', '1.25', '1.5', '1.75', '2'].indexOf(savedRate) !== -1) {
-      speedSelect.value = savedRate;
-      audio.playbackRate = Number(savedRate);
-    }
-
-    var savedPos = Number(storageGet(posKey));
-    if (isFinite(savedPos) && savedPos >= 3 && (knownDuration === 0 || savedPos < knownDuration - 3)) {
-      pendingSeek = savedPos;
-      updateProgressUI(savedPos);
-      statusEl.textContent = labelResumed + ' ' + formatTime(savedPos);
-    } else {
-      updateProgressUI(0);
-    }
+    updateProgressUI(0);
     updatePlayState(false);
 
-    // Event bindings
     playBtn.addEventListener('click', function () {
       if (audio.paused) {
         startPlayback();
@@ -268,31 +214,22 @@
 
     audio.addEventListener('pause', function () {
       updatePlayState(false);
-      savePosition(true);
     });
 
     audio.addEventListener('timeupdate', function () {
       if (!isScrubbing) {
         updateProgressUI(audio.currentTime || 0);
       }
-      savePosition(false);
     });
 
     audio.addEventListener('ended', function () {
       updatePlayState(false);
-      storageRemove(posKey);
       updateProgressUI(0);
     });
 
     audio.addEventListener('error', function () {
       statusEl.textContent = statusError;
       updatePlayState(false);
-    });
-
-    window.addEventListener('pagehide', function () {
-      if (!audio.paused || audio.currentTime >= 3) {
-        savePosition(true);
-      }
     });
   }
 

@@ -1,9 +1,4 @@
-/* ==========================================================================
-   PULYAEV.PRO — Light-Only European Editorial & Swiss Typographic System
-   Signature heritage accent: #05055F (Deep Indigo / ADVOLAW bridge)
-   WCAG 2.2 AA/AAA contrast calibrated on warm archival paper (#FAF9F6).
-   Full functionality without JavaScript.
-   ========================================================================== */
+/* PULYAEV.PRO — light editorial layout. Accent: #05055F. */
 
 :root {
   color-scheme: light;
@@ -2117,7 +2112,7 @@ a.tag-pill:hover {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.5fr) repeat(auto-fit, minmax(10rem, 1fr));
   gap: 1.75rem clamp(1.25rem, 3vw, 2.5rem);
   padding-bottom: 2rem;
   border-bottom: 1px solid var(--rule);
