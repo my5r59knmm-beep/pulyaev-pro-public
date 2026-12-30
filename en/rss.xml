@@ -5,7 +5,40 @@
     <link>https://pulyaev.pro/en/</link>
     <description>Advocate admitted in Russia since 2006. Managing Partner at ADVOLAW. Law. Economics. Business. Technology. People.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:10:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:59:21 GMT</lastBuildDate>
     <atom:link href="https://pulyaev.pro/en/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>When the System Decides Who Gets Paid</title>
+      <link>https://pulyaev.pro/en/essays/when-the-system-decides-who-gets-paid/</link>
+      <guid isPermaLink="true">https://pulyaev.pro/en/essays/when-the-system-decides-who-gets-paid/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A payout is marked as paid but never arrives. Why the ability to verify a platform’s settlement matters to sellers.</description>
+      <category>law-and-advocacy</category>
+      <category>digital-economy</category>
+      <category>digital-law</category>
+      <category>business-and-property-defense</category>
+    </item>
+    <item>
+      <title>A Judgment Is the Judge’s Responsibility: The Limits of AI in Court</title>
+      <link>https://pulyaev.pro/en/notes/judgment-only-a-human-can-own/</link>
+      <guid isPermaLink="true">https://pulyaev.pro/en/notes/judgment-only-a-human-can-own/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Delhi High Court set aside a judgment over unverified AI use and a flawed damages award. What this means for appeals in Russia.</description>
+      <category>law-and-advocacy</category>
+      <category>complex-disputes</category>
+      <category>artificial-intelligence</category>
+      <category>future-of-legal-profession</category>
+    </item>
+    <item>
+      <title>The AI Agent That ‘Works for You’: Authority, Traceability and Allocation of Risk</title>
+      <link>https://pulyaev.pro/en/research/agent-working-for-you-authority-and-risk/</link>
+      <guid isPermaLink="true">https://pulyaev.pro/en/research/agent-working-for-you-authority-and-risk/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>An AI agent can place orders or initiate payments without separate approval. When do its actions bind a company, and who bears the loss?</description>
+      <category>artificial-intelligence</category>
+      <category>digital-law</category>
+      <category>digital-economy</category>
+      <category>people-and-society</category>
+    </item>
   </channel>
 </rss>

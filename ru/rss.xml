@@ -5,7 +5,40 @@
     <link>https://pulyaev.pro/</link>
     <description>Российский адвокат с 2006 года. Управляющий партнёр ADVOLAW. Право. Экономика. Бизнес. Технологии. Человек.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:10:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:59:21 GMT</lastBuildDate>
     <atom:link href="https://pulyaev.pro/ru/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Когда система решает, кто получит деньги</title>
+      <link>https://pulyaev.pro/ru/essays/when-the-system-decides-who-gets-paid/</link>
+      <guid isPermaLink="true">https://pulyaev.pro/ru/essays/when-the-system-decides-who-gets-paid/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>В личном кабинете стоит «Выплачено», а деньги не пришли. Почему продавцу важно иметь возможность проверить расчёт платформы.</description>
+      <category>law-and-advocacy</category>
+      <category>digital-economy</category>
+      <category>digital-law</category>
+      <category>business-and-property-defense</category>
+    </item>
+    <item>
+      <title>Решение, за которое отвечает человек: пределы использования ИИ в суде</title>
+      <link>https://pulyaev.pro/ru/notes/judgment-only-a-human-can-own/</link>
+      <guid isPermaLink="true">https://pulyaev.pro/ru/notes/judgment-only-a-human-can-own/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Высокий суд Дели отменил решение из-за непроверенного применения ИИ и ошибки в расчёте убытков. Что важно для обжалования в России.</description>
+      <category>law-and-advocacy</category>
+      <category>complex-disputes</category>
+      <category>artificial-intelligence</category>
+      <category>future-of-legal-profession</category>
+    </item>
+    <item>
+      <title>Агент, который «работает на вас»: полномочия, проверяемость и распределение риска</title>
+      <link>https://pulyaev.pro/ru/research/agent-working-for-you-authority-and-risk/</link>
+      <guid isPermaLink="true">https://pulyaev.pro/ru/research/agent-working-for-you-authority-and-risk/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ИИ-агент может отправить заказ или инициировать платёж без отдельного одобрения. Когда его действия связывают компанию и кто несёт убытки?</description>
+      <category>artificial-intelligence</category>
+      <category>digital-law</category>
+      <category>digital-economy</category>
+      <category>people-and-society</category>
+    </item>
   </channel>
 </rss>

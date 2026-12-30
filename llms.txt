@@ -23,4 +23,22 @@
 - [Legal information](https://pulyaev.pro/en/legal/)
 - [Персональные данные](https://pulyaev.pro/ru/privacy/)
 - [Privacy policy](https://pulyaev.pro/en/privacy/)
+- [Публикации](https://pulyaev.pro/ru/essays/)
+- [Essays](https://pulyaev.pro/en/essays/)
+- [Исследования](https://pulyaev.pro/ru/research/)
+- [Research](https://pulyaev.pro/en/research/)
+- [Заметки](https://pulyaev.pro/ru/notes/)
+- [Notes](https://pulyaev.pro/en/notes/)
+
+## Feeds
+- [RSS (Russian)](https://pulyaev.pro/ru/rss.xml)
+- [RSS (English)](https://pulyaev.pro/en/rss.xml)
 - [Sitemap](https://pulyaev.pro/sitemap.xml)
+
+## Published articles
+- [Когда система решает, кто получит деньги](https://pulyaev.pro/ru/essays/when-the-system-decides-who-gets-paid/) (2026-12-30, RU)
+- [Решение, за которое отвечает человек: пределы использования ИИ в суде](https://pulyaev.pro/ru/notes/judgment-only-a-human-can-own/) (2026-12-30, RU)
+- [Агент, который «работает на вас»: полномочия, проверяемость и распределение риска](https://pulyaev.pro/ru/research/agent-working-for-you-authority-and-risk/) (2026-12-30, RU)
+- [When the System Decides Who Gets Paid](https://pulyaev.pro/en/essays/when-the-system-decides-who-gets-paid/) (2026-12-30, EN)
+- [A Judgment Is the Judge’s Responsibility: The Limits of AI in Court](https://pulyaev.pro/en/notes/judgment-only-a-human-can-own/) (2026-12-30, EN)
+- [The AI Agent That ‘Works for You’: Authority, Traceability and Allocation of Risk](https://pulyaev.pro/en/research/agent-working-for-you-authority-and-risk/) (2026-12-30, EN)
